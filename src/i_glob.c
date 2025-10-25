@@ -28,7 +28,7 @@
 #endif
 #include "lprintf.h"
 
-#if defined(_MSC_VER)
+#if defined(_MSC_VER) && !defined(HAVE_DIRENT_H)
 // For Visual C++, we need to include the win_opendir module.
 #include "WIN/win_opendir.h"
 #define strcasecmp _stricmp

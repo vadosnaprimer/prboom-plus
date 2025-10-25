@@ -1302,7 +1302,7 @@ static void Chip__WriteBD(Chip *self, Bit8u val)
 
 void Chip__WriteReg(Chip *self, Bit32u reg, Bit8u val)
 {
-	Bitu index;
+	Bitu index = 0;
 	switch ((reg & 0xf0) >> 4)
 	{
 	case 0x00 >> 4:
